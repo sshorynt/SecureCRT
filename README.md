@@ -1,5 +1,8 @@
 # SecureCRT
 
+Download latest version from Releases:       
+https://github.com/scrtiva/SecureCRT/releases/tag/v9.7.3
+
 ## Introduction
 
 SecureCRT is a terminal emulator and remote-access client designed for administering systems that expose command-line interfaces. It is commonly used to connect to servers, routers, switches, firewalls, appliances, and other managed devices through protocols such as SSH2 or Telnet. Its session-oriented design allows connection parameters to be stored once and reused, which is useful when an administrator repeatedly accesses the same infrastructure.
@@ -38,4 +41,4 @@ Color settings are available under **Session Options > Terminal > Appearance**. 
 
 For wide command output, adjust the logical terminal width under **Session Options > Terminal > Emulation**. The width is expressed in columns. If a router command or server report produces lines wider than the configured terminal, output may wrap onto additional lines and become difficult to compare. Increasing the logical column count can keep interface tables, routing information, and process listings aligned on a single line.
 
-The Emulation settings also define the size of the scrollback buffer. This buffer controls how much previously displayed terminal output remains accessible when scrolling back through a session. A larger value is useful when reviewing lengthy configuration data or extended troubleshooting output. Keep in mind that scrollback is only temporary session history and should not be treated as a replacement for logging. Once content is removed from the buffer, it cannot be restored from the terminal history. Enable logging whenever output needs to be preserved reliably.
+Scrollback behavior is configured in the same Emulation section. It determines how much earlier terminal output can still be viewed by scrolling upward during a session. Increasing the buffer can be helpful when working with long command results, configuration dumps, or diagnostic information. However, scrollback only provides temporary access to past output and does not offer permanent storage. When older lines exceed the buffer limit, they are no longer available. Use session logging if the output must be saved for later reference.
